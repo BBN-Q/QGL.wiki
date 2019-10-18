@@ -32,7 +32,7 @@ QGL is embedded in the python programming language. Currently, it is dependent o
 
 QGL relies on the concept of a "channel" to represent a qubit. The channel embodies the physical realization of the qubit in an experimental configuration or a simulation configuration. These characteristic can include physical qubit attributes, simulation or equipment mappings, and physical couplings between qubits. This configuration information is specified and maintained in an associated database, [bbndb](https://github.com/BBN-Q/bbndb), which is necessary for compiling the QGL program into inputs for physical systems (such as realizable signals/pulses) or simulation inputs (native instruction set). 
 
-While QGL is *not* dependent on [Auspex](https://github.com/BBN-Q/auspex), Auspex is an experiment control framework which greatly facilitates executing QGL programs on laboratory hardware. Auspex provides constructs for abstracting (defining) instruments, connectivity, and post processing to enable "hands off" experimental control of sophiscated experiments on a variety of laboratory equipment including AWGs, digitizers, current sources, etc.    
+While QGL is *not* dependent on [Auspex](https://github.com/BBN-Q/auspex), Auspex is an experiment control framework which greatly facilitates executing QGL programs on laboratory hardware. Auspex provides constructs for abstracting (defining) instruments, connectivity, and post processing to enable "hands off" experimental control of sophisticated experiments on a variety of laboratory equipment including AWGs, digitizers, current sources, etc.    
 
 
 
@@ -54,7 +54,7 @@ pip install -e .
 ```
 
 which will automatically fetch and install all of the requirement packages. As typical with package managers,
-this process will execute the package requirements enumerated in [setup.py.](../setup.py).   
+this process will execute the package requirements enumerated in [setup.py](https://github.com/BBN-Q/QGL/setup.py).   
    
 ## Examples: where to start <a name="Examples"></a>
 
@@ -382,4 +382,4 @@ Type:      function
 
 We encourage users to peruse the methods defined in BasicSequences for templates that may be useful in writing their own QGL programs.
 
-For additional information into QGL settings and compiler customizations (such as type of 2-qubit gate), please reveiw [config.py](../QGL/config.py). 
+For additional information into QGL settings and compiler customizations (such as type of 2-qubit gate), please reveiw [config.py](https://github.com/BBN-Q/QGL/QGL/config.py). 
